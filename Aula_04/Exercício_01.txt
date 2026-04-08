@@ -1,0 +1,6 @@
+
+Exercício 1: O que é uma sessão?
+
+Uma sessão é como um "crachá virtual". Quando você faz login, o servidor cria esse crachá e te entrega. 
+Enquanto você navega pelas páginas,o servidor olha para o seu crachá e sabe que você é você. 
+Quando você fecha o navegador ou clica em "Sair", o crachá é destruído.

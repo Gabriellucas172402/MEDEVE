@@ -1,0 +1,22 @@
+
+Exercício 01
+
+
+
+
+
+data: Guarda os arquivos que simulam o banco de dados (nossos arrays).
+
+includes: Guarda pedaços de código que se repetem, como o topo (header) e o rodapé (footer).
+
+pages: Onde ficam as páginas reais de conteúdo (formulários, listas, etc).
+
+
+
+
+
+
+
+
+
+

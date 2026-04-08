@@ -1,0 +1,8 @@
+Exercício 02
+
+
+
+O controle visual foca na interface e na experiência do usuário, ocultando menus e botões que não pertencem ao seu perfil para evitar confusão e erros de navegação
+Já o controle lógico é a segurança real feita no servidor via PHP, 
+que valida as permissões e bloqueia o acesso mesmo que alguém tente acessar uma página restrita digitando o endereço direto na URL.Assim,
+o visual organiza o que o usuário vê, enquanto o lógico garante que as regras de acesso sejam estritamente respeitadas.

@@ -1,14 +1,14 @@
 
-
-
 Exercício 3
+
+
 Explique a função das pastas:
 
-1- data: Onde a informação está guardada.
+1- data: Guarda os arquivos que simulam o banco de dados (nossos arrays de PHP)
 
-2- includes: As ferramentas e partes fixas (topo, menu, rodapé).
+2- includes: Guarda pedaços de código que se repetem em várias páginas, como o menu e o topo do site
 
-3- pages: Onde o sistema realmente acontece para o usuário.
+3- pages: Onde ficam as telas reais do sistema que o usuário acessa (listagem, formulários, etc)
 
 
 

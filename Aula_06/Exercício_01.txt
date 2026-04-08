@@ -1,0 +1,10 @@
+
+
+Exercício 1
+
+
+
+
+
+O Bootstrap é uma biblioteca de visual pronta que serve para deixar o site bonito, 
+organizado e adaptável ao celular (responsivo) sem que precise criar todo o design do zero.

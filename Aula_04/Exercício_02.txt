@@ -1,0 +1,6 @@
+
+O que acontece se acessarmos uma página protegida sem estar logado?
+
+
+Se  tentar acessar uma página protegida sem estar logado, 
+o comportamento padrão do sistema é negar o acesso e redirecionar você automaticamente para a tela de login.

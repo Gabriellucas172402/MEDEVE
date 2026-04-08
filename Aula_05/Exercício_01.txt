@@ -1,0 +1,8 @@
+Exercícios 05
+
+
+
+1. O que é perfil de usuário?
+É uma categoria atribuída ao usuário no sistema que define suas permissões. 
+É como em uma empresa: o estagiário tem acesso a certas pastas,
+enquanto o diretor tem acesso a tudo. No código, usamos isso para filtrar o que aparece na tela.
