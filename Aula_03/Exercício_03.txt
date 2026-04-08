@@ -1,0 +1,17 @@
+
+
+
+Exercício 3
+Explique a função das pastas:
+
+1- data: Onde a informação está guardada.
+
+2- includes: As ferramentas e partes fixas (topo, menu, rodapé).
+
+3- pages: Onde o sistema realmente acontece para o usuário.
+
+
+
+
+
+

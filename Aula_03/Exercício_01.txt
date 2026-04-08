@@ -1,0 +1,10 @@
+Exercício 01
+
+por que organizar pastas é importante em um sistema?
+
+A devida importância da organização se mostra na agilidade da manipulação de dados e no devido gerenciamento de pastas e arquivos, 
+mostrando que a organização não é apenas uma mera questão de gosto,
+e sim algo essencial interligado, como uma espécie de sinônimo enraizado do conceito de sucesso,
+moldando a forma como muitos programadores agem, 
+adiantando diversos projetos e facilitando a vida de milhões de profissionais.
+
